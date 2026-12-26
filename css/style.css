@@ -1,0 +1,10 @@
+.login { max-width: 400px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+@media (min-width: 992px) { .layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; } }
+.log { max-height: 400px; overflow-y: auto; overflow-wrap: anywhere; }
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff !important; }
+  .layout { display: block; }
+  .card { border: 0 !important; }
+}
